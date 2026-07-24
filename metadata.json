@@ -1,0 +1,6 @@
+{
+  "name": "Listening Test & TTS Studio",
+  "description": "Interactive English listening test practice app with Gemini 3.1 Flash TTS audio player, Section A quiz, line-by-line audio sync, and custom test generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
